@@ -1,0 +1,22 @@
+# Símbolos deducidos de la ROM US, flowerFestival.cutscene
+D_80189824 = 0x80189824
+_balloonsAssetsIndexSegmentRomEnd = 0x00cc2690
+_balloonsAssetsIndexSegmentRomStart = 0x00cc2670
+_balloonsTextureSegmentRomEnd = 0x00cc2670
+_balloonsTextureSegmentRomStart = 0x00cc1bd0
+_festivalDanceSegmentRomEnd = 0x00fef9f0
+_festivalDanceSegmentRomStart = 0x00feea40
+_festivalThemeSegmentRomEnd = 0x00fe9040
+_festivalThemeSegmentRomStart = 0x00fe7e00
+acquiredPowerNutBits = 0x80215eb8
+gCutsceneCompletionFlags = 0x801891d4
+gCutsceneIndex = 0x801c3b66
+gFlowerFestivalGoddess = 0x801c3f44
+gGold = 0x801fd60c
+gHappiness = 0x80182fb8
+gHarvestKing = 0x80204ff8
+gMaximumStamina = 0x8020563f
+gSumGirlsWithHighAffection = 0x80204fb0
+gWife = 0x802373e9
+lifeEventBits = 0x8013d1c8
+npcAffection = 0x801c3f90

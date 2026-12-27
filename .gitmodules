@@ -1,0 +1,6 @@
+[submodule "mod/hm64-decomp"]
+	path = mod/hm64-decomp
+	url = https://github.com/harvestwhisperer/hm64-decomp
+[submodule "mod/HarvestMoon64RecompSyms"]
+	path = mod/HarvestMoon64RecompSyms
+	url = https://github.com/HarvestMoon64Recomp/HarvestMoon64RecompSyms

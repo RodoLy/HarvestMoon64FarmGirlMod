@@ -1,0 +1,18 @@
+# Se compila o se genera (herramientas/generar.sh)
+mod/build/
+extraido/
+tmp/
+__pycache__/
+mod/src/granjera_data.h
+mod/src/eleccion_data.h
+mod/src/diosa_escena.h
+
+# Nada de los juegos
+*.z64
+*.n64
+*.v64
+*.iso
+*.BIN
+*.bin
+*.nrm
+*.elf

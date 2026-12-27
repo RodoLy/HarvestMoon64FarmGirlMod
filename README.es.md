@@ -1,0 +1,65 @@
+# Farm Girl (Back to Nature)
+
+[English](README.md) · **Español**
+
+Un mod para **Harvest Moon 64: Recompiled** con el que juegas con **Claire**, la granjera de **Harvest Moon: Back to Nature** (el juego de la chica de *Harvest Moon: Boy & Girl* para PSP), en lugar del chico.
+
+Versión 1.0.7 · por RodoLy · [Novedades](CHANGELOG.md) (en inglés)
+
+> [!NOTE]
+> **Este mod se hizo con ayuda de IA.** Yo lo dirigí y supervisé cada paso: qué hacer, cómo debía verse, probarlo en mi propia PC y decidir qué se queda. Si no te gusta que se haya hecho con ayuda de IA, no pasa nada: simplemente no lo uses.
+
+## Qué hace
+
+- **Sus propios dibujos en las 8 direcciones**, de Back to Nature: andar, correr, todas las herramientas, los animales, pescar, montar a caballo, nadar, comer, dormir, la boda con su vestido blanco y más. Cuando Back to Nature no tiene un dibujo para una pose, se monta con piezas de sus dibujos originales.
+- **Chico o chica:** al empezar una partida nueva, el juego pregunta «Are you a boy or a girl?». Si eliges el chico, sale igual que en el juego original. Lo que elijas se guarda en la partida.
+- **Textos para una chica:** 159 mensajes que trataban al protagonista como chico (Brother, he, guy, King...) la tratan como chica. En las opciones puedes volver a los originales. Los textos siguen en inglés.
+- **Diosa de la Fiesta de las Flores:** desde su segunda primavera, con 100 de amistad (de 255) con el alcalde, Basil y Lillia, Claire sale en la votación con el nombre que le pusiste. Si le toca, desfila con su traje y elige con quién bailar. Si no, entra con las demás chicas echando flores.
+- **Su bolsa de semillas:** la fucsia de Back to Nature.
+
+Para casarte con Harris, Gray, Jeff, Cliff o Kai está mi otro mod, [Marry the Rivals](https://github.com/RodoLy/HarvestMoon64MarryTheRivals). Cada uno funciona solo, y también juntos.
+
+## Instalación
+
+Necesitas Harvest Moon 64: Recompiled 1.0.0 o posterior. El mismo archivo `.nrm` vale para todos los sistemas en los que funciona el juego.
+
+1. Consigue `hm64_granjera_btn.nrm` en [Releases](https://github.com/RodoLy/HarvestMoon64FarmGirl/releases) o [compílalo](#compilar).
+2. En el juego, abre **Mods**, pulsa **Install Mods** y elige el archivo.
+3. Comprueba que **Farm Girl (Back to Nature)** está activado.
+4. Empieza una partida nueva y elige la chica, o carga una de tus partidas. Las guardadas antes de instalar el mod se cargan con la chica.
+
+**Opción, en el menú de mods:** *Text*, Female (por defecto, en femenino) u Original. Vale desde el siguiente mensaje.
+
+**Para quitarlo**, desactívalo en el menú de mods. Vuelve a salir el chico y la partida sigue funcionando.
+
+## Compilar
+
+En este repositorio no hay ninguna ROM, ningún dibujo ni ninguna escena de los juegos. Esos archivos los generas con tus propias copias de Harvest Moon 64 (USA) y Harvest Moon: Boy & Girl (PSP, USA).
+
+Necesitas Linux o WSL con Python 3, `make`, LLVM/Clang 18 y `RecompModTool`, de [N64Recomp](https://github.com/N64Recomp/N64Recomp).
+
+```sh
+git clone --recurse-submodules https://github.com/RodoLy/HarvestMoon64FarmGirl
+cd HarvestMoon64FarmGirl
+cp /ruta/de/tu/rom.z64 mod/hm64-decomp/baserom.us.z64
+python3 herramientas/iso9660.py /ruta/de/boy_and_girl.iso extract tmp/iso /PSP_GAME/USRDIR/GIRL_FILE.BIN
+bash herramientas/generar.sh tmp/iso/PSP_GAME/USRDIR/GIRL_FILE.BIN
+cd mod
+make
+RecompModTool mod.toml build
+```
+
+Si LLVM 18 no está en `/usr/lib/llvm-18/bin`, pon su carpeta en `LLVM`.
+
+| Carpeta | Qué tiene |
+|---|---|
+| `mod/src` | El mod: `granjera.c` (dibujos y textos), `eleccion.c` (chico o chica), `diosa.c` (Fiesta de las Flores) |
+| `herramientas` | Los programas que generan los dibujos y las escenas |
+
+## Créditos y licencia
+
+- Los dibujos de Claire son de *Harvest Moon: Back to Nature* / *Harvest Moon: Boy & Girl*.
+- [HM64RecompModTemplate](https://github.com/HarvestMoon64Recomp/HM64RecompModTemplate) y [HarvestMoon64RecompSyms](https://github.com/HarvestMoon64Recomp/HarvestMoon64RecompSyms).
+- [hm64-decomp](https://github.com/harvestwhisperer/hm64-decomp), la decompilación de Harvest Moon 64.
+
+El código va con la [GPL 3.0](LICENSE), como la plantilla. La licencia cubre solo el código de este repositorio, no los juegos ni nada sacado de ellos. Harvest Moon 64 y Harvest Moon: Back to Nature pertenecen a sus respectivos dueños. Este es un mod hecho por fans y no tiene relación con ellos.
