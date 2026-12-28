@@ -17,7 +17,7 @@ Versión 1.0.7 · por RodoLy · [Novedades](CHANGELOG.md) (en inglés)
 - **Diosa de la Fiesta de las Flores:** desde su segunda primavera, con 100 de amistad (de 255) con el alcalde, Basil y Lillia, Claire sale en la votación con el nombre que le pusiste. Si le toca, desfila con su traje y elige con quién bailar. Si no, entra con las demás chicas echando flores.
 - **Su bolsa de semillas:** la fucsia de Back to Nature.
 
-Para casarte con Harris, Gray, Jeff, Cliff o Kai está mi otro mod, [Marry the Rivals](https://github.com/RodoLy/HarvestMoon64BachelorsMod). Cada uno funciona solo, y también juntos.
+Para casarte con Harris, Gray, Jeff, Cliff o Kai está mi otro mod, [Bachelors](https://github.com/RodoLy/HarvestMoon64BachelorsMod). Cada uno funciona solo, y también juntos.
 
 ## Instalación
 

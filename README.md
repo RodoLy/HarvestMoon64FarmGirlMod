@@ -17,7 +17,7 @@ Version 1.0.7 · by RodoLy · [What's new](CHANGELOG.md)
 - **Goddess of the Flower Festival:** from her second spring, with 100 friendship (of 255) with the Mayor, Basil and Lillia, Claire is on the ballot under the name you gave her. If she is chosen, she walks the parade in her festival costume and picks who to dance with. If not, she comes in with the other girls, throwing flowers.
 - **Her seed bag:** the fuchsia one from Back to Nature.
 
-To marry Harris, Gray, Jeff, Cliff or Kai, see my other mod, [Marry the Rivals](https://github.com/RodoLy/HarvestMoon64BachelorsMod). Each one works alone, and they work together.
+To marry Harris, Gray, Jeff, Cliff or Kai, see my other mod, [Bachelors](https://github.com/RodoLy/HarvestMoon64BachelorsMod). Each one works alone, and they work together.
 
 ## Installation
 
