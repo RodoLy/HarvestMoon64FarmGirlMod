@@ -17,13 +17,13 @@ Version 1.0.7 · by RodoLy · [What's new](CHANGELOG.md)
 - **Goddess of the Flower Festival:** from her second spring, with 100 friendship (of 255) with the Mayor, Basil and Lillia, Claire is on the ballot under the name you gave her. If she is chosen, she walks the parade in her festival costume and picks who to dance with. If not, she comes in with the other girls, throwing flowers.
 - **Her seed bag:** the fuchsia one from Back to Nature.
 
-To marry Harris, Gray, Jeff, Cliff or Kai, see my other mod, [Marry the Rivals](https://github.com/RodoLy/HarvestMoon64MarryTheRivals). Each one works alone, and they work together.
+To marry Harris, Gray, Jeff, Cliff or Kai, see my other mod, [Marry the Rivals](https://github.com/RodoLy/HarvestMoon64MarryTheRivalsMod). Each one works alone, and they work together.
 
 ## Installation
 
 You need Harvest Moon 64: Recompiled 1.0.0 or newer. The same `.nrm` file is for every system the game runs on.
 
-1. Get `hm64_granjera_btn.nrm` from [Releases](https://github.com/RodoLy/HarvestMoon64FarmGirl/releases), or [build it](#building).
+1. Get `hm64_granjera_btn.nrm` from [Releases](https://github.com/RodoLy/HarvestMoon64FarmGirlMod/releases), or [build it](#building).
 2. In the game, open **Mods**, click **Install Mods** and choose the file.
 3. Make sure **Farm Girl (Back to Nature)** is enabled.
 4. Start a new game and choose the girl, or load one of your saves. Saves made before installing the mod load with the girl.
@@ -39,8 +39,8 @@ No ROM, sprite or scene from the games is in this repository. You make those fil
 You need Linux or WSL with Python 3, `make`, LLVM/Clang 18 and `RecompModTool` from [N64Recomp](https://github.com/N64Recomp/N64Recomp).
 
 ```sh
-git clone --recurse-submodules https://github.com/RodoLy/HarvestMoon64FarmGirl
-cd HarvestMoon64FarmGirl
+git clone --recurse-submodules https://github.com/RodoLy/HarvestMoon64FarmGirlMod
+cd HarvestMoon64FarmGirlMod
 cp /path/to/your/rom.z64 mod/hm64-decomp/baserom.us.z64
 python3 herramientas/iso9660.py /path/to/boy_and_girl.iso extract tmp/iso /PSP_GAME/USRDIR/GIRL_FILE.BIN
 bash herramientas/generar.sh tmp/iso/PSP_GAME/USRDIR/GIRL_FILE.BIN

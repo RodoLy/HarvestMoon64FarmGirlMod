@@ -37,7 +37,7 @@ Uso (desde la raíz del repositorio):
   python3 -B herramientas/diosa_escena.py [<decomp> [<salida.h>]]
 
 Ensambla con cpp, el transpilador de escenas de la decomp y clang (el método es
-el de HarvestMoon64MarryTheRivals/herramientas/banco_escenas.py). Comprueba que el banco
+el de HarvestMoon64MarryTheRivalsMod/herramientas/banco_escenas.py). Comprueba que el banco
 del juego sin tocar sale idéntico al de la ROM y que lo único que cambia en él
 son las ramas de CAMBIOS y CAMBIOS_PETALOS.
 """

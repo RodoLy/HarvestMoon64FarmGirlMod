@@ -17,13 +17,13 @@ Versión 1.0.7 · por RodoLy · [Novedades](CHANGELOG.md) (en inglés)
 - **Diosa de la Fiesta de las Flores:** desde su segunda primavera, con 100 de amistad (de 255) con el alcalde, Basil y Lillia, Claire sale en la votación con el nombre que le pusiste. Si le toca, desfila con su traje y elige con quién bailar. Si no, entra con las demás chicas echando flores.
 - **Su bolsa de semillas:** la fucsia de Back to Nature.
 
-Para casarte con Harris, Gray, Jeff, Cliff o Kai está mi otro mod, [Marry the Rivals](https://github.com/RodoLy/HarvestMoon64MarryTheRivals). Cada uno funciona solo, y también juntos.
+Para casarte con Harris, Gray, Jeff, Cliff o Kai está mi otro mod, [Marry the Rivals](https://github.com/RodoLy/HarvestMoon64MarryTheRivalsMod). Cada uno funciona solo, y también juntos.
 
 ## Instalación
 
 Necesitas Harvest Moon 64: Recompiled 1.0.0 o posterior. El mismo archivo `.nrm` vale para todos los sistemas en los que funciona el juego.
 
-1. Consigue `hm64_granjera_btn.nrm` en [Releases](https://github.com/RodoLy/HarvestMoon64FarmGirl/releases) o [compílalo](#compilar).
+1. Consigue `hm64_granjera_btn.nrm` en [Releases](https://github.com/RodoLy/HarvestMoon64FarmGirlMod/releases) o [compílalo](#compilar).
 2. En el juego, abre **Mods**, pulsa **Install Mods** y elige el archivo.
 3. Comprueba que **Farm Girl (Back to Nature)** está activado.
 4. Empieza una partida nueva y elige la chica, o carga una de tus partidas. Las guardadas antes de instalar el mod se cargan con la chica.
@@ -39,8 +39,8 @@ En este repositorio no hay ninguna ROM, ningún dibujo ni ninguna escena de los 
 Necesitas Linux o WSL con Python 3, `make`, LLVM/Clang 18 y `RecompModTool`, de [N64Recomp](https://github.com/N64Recomp/N64Recomp).
 
 ```sh
-git clone --recurse-submodules https://github.com/RodoLy/HarvestMoon64FarmGirl
-cd HarvestMoon64FarmGirl
+git clone --recurse-submodules https://github.com/RodoLy/HarvestMoon64FarmGirlMod
+cd HarvestMoon64FarmGirlMod
 cp /ruta/de/tu/rom.z64 mod/hm64-decomp/baserom.us.z64
 python3 herramientas/iso9660.py /ruta/de/boy_and_girl.iso extract tmp/iso /PSP_GAME/USRDIR/GIRL_FILE.BIN
 bash herramientas/generar.sh tmp/iso/PSP_GAME/USRDIR/GIRL_FILE.BIN
