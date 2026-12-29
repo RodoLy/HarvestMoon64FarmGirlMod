@@ -4,7 +4,7 @@
 
 Un mod para **Harvest Moon 64: Recompiled** con el que juegas con **Claire**, la granjera de **Harvest Moon: Back to Nature** (el juego de la chica de *Harvest Moon: Boy & Girl* para PSP), en lugar del chico.
 
-Versión 1.0.7 · por RodoLy · [Novedades](CHANGELOG.md) (en inglés)
+Versión 1.0.8 · por RodoLy · [Novedades](CHANGELOG.md) (en inglés)
 
 > [!NOTE]
 > **Este mod se hizo con ayuda de IA.** Yo lo dirigí y supervisé cada paso: qué hacer, cómo debía verse, probarlo en mi propia PC y decidir qué se queda. Si no te gusta que se haya hecho con ayuda de IA, no pasa nada: simplemente no lo uses.
@@ -14,7 +14,7 @@ Versión 1.0.7 · por RodoLy · [Novedades](CHANGELOG.md) (en inglés)
 - **Sus propios dibujos en las 8 direcciones**, de Back to Nature: andar, correr, todas las herramientas, los animales, pescar, montar a caballo, nadar, comer, dormir, la boda con su vestido blanco y más. Cuando Back to Nature no tiene un dibujo para una pose, se monta con piezas de sus dibujos originales.
 - **Chico o chica:** al empezar una partida nueva, el juego pregunta «Are you a boy or a girl?». Si eliges el chico, sale igual que en el juego original. Lo que elijas se guarda en la partida.
 - **Textos para una chica:** 159 mensajes que trataban al protagonista como chico (Brother, he, guy, King...) la tratan como chica. En las opciones puedes volver a los originales. Los textos siguen en inglés.
-- **Diosa de la Fiesta de las Flores:** desde su segunda primavera, con 100 de amistad (de 255) con el alcalde, Basil y Lillia, Claire sale en la votación con el nombre que le pusiste. Si le toca, desfila con su traje y elige con quién bailar. Si no, entra con las demás chicas echando flores.
+- **Diosa de la Fiesta de las Flores:** desde su segunda primavera, con 100 de amistad (de 255) con el alcalde, Basil y Lillia, Claire sale en la votación con el nombre que le pusiste. Si le toca, desfila con su traje y elige con quién bailar, y todos los de la fiesta la felicitan con frases del juego. Si no, entra con las demás chicas echando flores.
 - **Su bolsa de semillas:** la fucsia de Back to Nature.
 
 Para casarte con Harris, Gray, Jeff, Cliff o Kai está mi otro mod, [Bachelors](https://github.com/RodoLy/HarvestMoon64BachelorsMod). Cada uno funciona solo, y también juntos.

@@ -4,7 +4,7 @@
 
 A mod for **Harvest Moon 64: Recompiled** that lets you play as **Claire**, the farm girl from **Harvest Moon: Back to Nature** (the girl's game in *Harvest Moon: Boy & Girl* for PSP), instead of the boy.
 
-Version 1.0.7 · by RodoLy · [What's new](CHANGELOG.md)
+Version 1.0.8 · by RodoLy · [What's new](CHANGELOG.md)
 
 > [!NOTE]
 > **This mod was made with the help of AI.** I directed it and supervised every step: what to do, how it should look, testing it on my own PC and deciding what stays. If you don't like that it was made with AI's help, that's fine: just don't use it.
@@ -14,7 +14,7 @@ Version 1.0.7 · by RodoLy · [What's new](CHANGELOG.md)
 - **Her own sprites in all 8 directions**, from Back to Nature: walking, running, every tool, the animals, fishing, riding the horse, swimming, eating, sleeping, the wedding in her white dress, and more. When Back to Nature has no drawing for a pose, it is put together from pieces of her original sprites.
 - **Boy or girl:** a new game asks "Are you a boy or a girl?". If you pick the boy, he stays as in the original game. Your choice is kept in your save file.
 - **Text for a girl:** 159 messages that called the player a boy (Brother, he, guy, King...) refer to a girl instead. You can switch back to the original text in the options.
-- **Goddess of the Flower Festival:** from her second spring, with 100 friendship (of 255) with the Mayor, Basil and Lillia, Claire is on the ballot under the name you gave her. If she is chosen, she walks the parade in her festival costume and picks who to dance with. If not, she comes in with the other girls, throwing flowers.
+- **Goddess of the Flower Festival:** from her second spring, with 100 friendship (of 255) with the Mayor, Basil and Lillia, Claire is on the ballot under the name you gave her. If she is chosen, she walks the parade in her festival costume and picks who to dance with, and everyone at the festival congratulates her with lines from the game. If not, she comes in with the other girls, throwing flowers.
 - **Her seed bag:** the fuchsia one from Back to Nature.
 
 To marry Harris, Gray, Jeff, Cliff or Kai, see my other mod, [Bachelors](https://github.com/RodoLy/HarvestMoon64BachelorsMod). Each one works alone, and they work together.

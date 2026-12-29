@@ -12,6 +12,9 @@
 // salen de herramientas/diosa_escena.py, y los dibujos los pone granjera.c. Con
 // el chico, o si no es candidata, todo es como en el juego.
 //
+// Acabado su desfile, todos la felicitan con frases del propio juego (diosa_texto
+// y textos_diosa.h).
+//
 // Fuera de la fiesta, gFlowerFestivalGoddess nunca dice que es ella: el juego
 // no conoce ese número y, sin el mod, no entraría nadie en el desfile y la
 // fiesta se quedaría parada. Guarda una de las cinco chicas, que es quien
@@ -58,6 +61,8 @@ static u8 diosa_del_juego = MARIA;
 #define DESFILE_DIOSA 1         // es la Diosa
 #define DESFILE_PETALOS 2       // echa flores con las chicas
 static u8 diosa_en_escena = DESFILE_DEL_JUEGO;
+// Quiénes la han felicitado ya en esta fiesta (un bit cada uno, game/npc.h).
+static u32 diosa_felicitada = 0;
 
 // Puede salir elegida si no es su primera primavera en el pueblo y se lleva
 // bien con quienes hacen la fiesta: el alcalde, Basil y Lillia.
@@ -128,6 +133,7 @@ RECOMP_HOOK("loadCutscene") void diosa_escena_antes(void) {
     if (gCutsceneIndex != CUTSCENE_FLOWER_FESTIVAL) {
         return;
     }
+    diosa_felicitada = 0;
     if (granjera_es_chica && (diosa_ella || gFlowerFestivalGoddess == DIOSA_ELLA)) {
         if (gFlowerFestivalGoddess != DIOSA_ELLA) {
             diosa_del_juego = gFlowerFestivalGoddess;
@@ -188,7 +194,48 @@ RECOMP_HOOK("startNewDay") void diosa_dia_nuevo(void) {
 
 // --- Los textos --------------------------------------------------------------
 
+// Por dónde va la fiesta: la primera palabra de la escena son sus avisos.
+#define FIESTA_DESFILADO 2      // ha acabado el desfile
+#define FIESTA_ELIGIENDO 4      // el alcalde le ha dicho que elija pareja
+
+// Lo que le dicen por haber sido la Diosa, en vez de este mensaje, o NULL. Desde
+// que acaba el desfile hasta que habla con el alcalde, siempre que les habla. Pero
+// el alcalde está a su lado al acabar, así que después aún la felicitan los vecinos
+// que no lo hayan hecho (él también), una vez; luego, lo de siempre.
+static const DiosaFrase* diosa_felicitacion(u16 mensaje) {
+    u32 avisos = *(u32*)CUTSCENE_BYTECODE_BUFFER_2;
+    u32 eligiendo = (avisos & FIESTA_ELIGIENDO) != 0;
+    u32 i;
+
+    if (!eligiendo && !(avisos & FIESTA_DESFILADO)) {
+        return NULL;
+    }
+    for (i = 0; i < DIOSA_FRASES; i++) {
+        const DiosaFrase* frase = &diosa_frases[i];
+        u8 quien = frase->quien;
+
+        if (frase->mensaje != mensaje || frase->eligiendo != eligiendo ||
+            (frase->esposa && !(gWife == quien && checkLifeEventBit(MARRIED)))) {
+            continue;
+        }
+        // Lo que le dice su novio o marido es de hm64-pretendientes, que lo cambia
+        // en este mismo momento.
+        if (quien >= HARRIS && quien <= KAI && gWife == quien &&
+            (checkLifeEventBit(MARRIED) || checkLifeEventBit(ENGAGED))) {
+            return NULL;
+        }
+        if (eligiendo && (diosa_felicitada & (1U << quien))) {
+            return NULL;
+        }
+        diosa_felicitada |= 1U << quien;
+        return frase;
+    }
+    return NULL;
+}
+
 const unsigned char* diosa_texto(u16 banco, u16 mensaje, u16* largo) {
+    const DiosaFrase* frase;
+
     if (banco == FESTIVALS_TEXT_INDEX && mensaje == 34) {
         diosa_en_urna = diosa_candidata();
         if (diosa_en_urna) {
@@ -200,6 +247,11 @@ const unsigned char* diosa_texto(u16 banco, u16 mensaje, u16* largo) {
     if (banco != FLOWER_FESTIVAL_TEXT_INDEX || gFlowerFestivalGoddess != DIOSA_ELLA ||
         !(gCutsceneFlags & CUTSCENE_ACTIVE) || gCutsceneIndex != CUTSCENE_FLOWER_FESTIVAL) {
         return NULL;
+    }
+    frase = diosa_felicitacion(mensaje);
+    if (frase != NULL) {
+        *largo = frase->largo;
+        return frase->datos;
     }
     switch (mensaje) {
         case 0:
