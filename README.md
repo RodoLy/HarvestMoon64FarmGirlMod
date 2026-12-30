@@ -9,6 +9,14 @@ Version 1.0.8 · by RodoLy · [What's new](CHANGELOG.md)
 > [!NOTE]
 > **This mod was made with the help of AI.** I directed it and supervised every step: what to do, how it should look, testing it on my own PC and deciding what stays. If you don't like that it was made with AI's help, that's fine: just don't use it.
 
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="images/boy_or_girl.png" alt="A new game asks who you are"><br><sub>A new game asks who you are</sub></td>
+    <td width="33%" valign="top"><img src="images/farm_watering_can.png" alt="Watering the field"><br><sub>Watering the field</sub></td>
+    <td width="33%" valign="top"><img src="images/horse.png" alt="Riding the horse"><br><sub>Riding the horse</sub></td>
+  </tr>
+</table>
+
 ## Features
 
 - **Her own sprites in all 8 directions**, from Back to Nature: walking, running, every tool, the animals, fishing, riding the horse, swimming, eating, sleeping, the wedding in her white dress, and more. When Back to Nature has no drawing for a pose, it is put together from pieces of her original sprites.
@@ -18,6 +26,21 @@ Version 1.0.8 · by RodoLy · [What's new](CHANGELOG.md)
 - **Her seed bag:** the fuchsia one from Back to Nature.
 
 To marry Harris, Gray, Jeff, Cliff or Kai, see my other mod, [Bachelors](https://github.com/RodoLy/HarvestMoon64BachelorsMod). Each one works alone, and they work together.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="images/goddess_announcement.png" alt="The Mayor announces that Claire is the Goddess"><br><sub>The Mayor announces that Claire is the Goddess</sub></td>
+    <td width="33%" valign="top"><img src="images/goddess_parade.png" alt="Claire in the parade"><br><sub>Claire in the parade</sub></td>
+    <td width="33%" valign="top"><img src="images/goddess_choose_partner.png" alt="She asks Kai to dance (with Bachelors)"><br><sub>She asks Kai to dance (with Bachelors)</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="images/goddess_dance_09.png" alt="The dance in her costume (with Bachelors)"><br><sub>The dance in her costume (with Bachelors)</sub></td>
+    <td width="33%" valign="top"><img src="images/petals.png" alt="When Maria is the Goddess, Claire throws flowers with the other girls"><br><sub>When Maria is the Goddess, Claire throws flowers with the other girls</sub></td>
+    <td width="33%" valign="top"><img src="images/cliff_8_wedding.png" alt="Her wedding dress (marrying Cliff, with Bachelors)"><br><sub>Her wedding dress (marrying Cliff, with Bachelors)</sub></td>
+  </tr>
+</table>
 
 ## Installation
 
@@ -34,7 +57,7 @@ You need Harvest Moon 64: Recompiled 1.0.0 or newer. The same `.nrm` file is for
 
 ## Building
 
-No ROM, sprite or scene from the games is in this repository. You make those files from your own copies of Harvest Moon 64 (USA) and Harvest Moon: Boy & Girl (PSP, USA).
+Apart from the screenshots, no ROM, sprite or scene from the games is in this repository. You make those files from your own copies of Harvest Moon 64 (USA) and Harvest Moon: Boy & Girl (PSP, USA).
 
 You need Linux or WSL with Python 3, `make`, LLVM/Clang 18 and `RecompModTool` from [N64Recomp](https://github.com/N64Recomp/N64Recomp).
 
