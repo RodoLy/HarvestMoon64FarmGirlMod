@@ -8,13 +8,13 @@
 id = "hm64_granjera_btn"
 
 # Version of this mod.
-version = "1.0.8"
+version = "1.1.0"
 
 # The name that will show up for this mod in the mod menu. This should be human readable.
 display_name = "Farm Girl (Back to Nature)"
 
 # The description that will show up when this mod is displayed in the mod menu. This should be human readable.
-description = "Play as Claire, the farm girl from Harvest Moon: Back to Nature (Boy & Girl), instead of the boy, with her own sprites and animations in all 8 directions. When you start a new game you choose boy or girl, and the choice is kept in your save file. From her second spring, if she gets along with the Mayor, Basil and Lillia, she can also be voted Goddess of the Flower Festival and choose who to dance with; the years she isn't, she joins the other girls in the parade and throws flowers. Text that called the player a boy (Brother, he, guy, King...) now refers to a girl; you can switch back to the original text in this mod's options."
+description = "Play as Claire, the farm girl from Harvest Moon: Back to Nature (Boy & Girl), instead of the boy, with her own sprites and animations in all 8 directions. When you start a new game you choose boy or girl, and the choice is kept in your save file. Saves started without the mod stay as the original game, with the boy. From her second spring, if she gets along with the Mayor, Basil and Lillia, she can also be voted Goddess of the Flower Festival and choose who to dance with; the years she isn't, she joins the other girls in the parade and throws flowers. Text that called the player a boy (Brother, he, guy, King...) now refers to a girl; you can switch back to the original text in this mod's options."
 
 # A short description that will show up in this mod's entry in the mod list. This should be human readable and kept short
 # to prevent it from being cut off due to the limited space.

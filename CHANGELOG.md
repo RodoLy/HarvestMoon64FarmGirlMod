@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- The mod only works in games started with it. Saves started without the mod stay as the original game, with the boy.
+
 ## 1.0.8
 
 - When Claire is the Goddess of the Flower Festival, everyone there congratulates her after the parade. The lines come from the game, most of them from the horse race.

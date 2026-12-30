@@ -4,7 +4,7 @@
 
 Un mod para **Harvest Moon 64: Recompiled** con el que juegas con **Claire**, la granjera de **Harvest Moon: Back to Nature** (el juego de la chica de *Harvest Moon: Boy & Girl* para PSP), en lugar del chico.
 
-Versión 1.0.8 · por RodoLy · [Novedades](CHANGELOG.md) (en inglés)
+Versión 1.1.0 · por RodoLy · [Novedades](CHANGELOG.md) (en inglés)
 
 > [!NOTE]
 > **Sobre la IA.** Para hacer este mod me ayudé de la IA, pero no lo hizo todo ella. La idea y las decisiones son mías, y supervisé todo el trabajo: revisé cómo se ve y se mueve Claire, pedí cambios cuando algo no me convencía y probé el mod en el juego, en mi propia PC. Los dibujos de Claire son de Back to Nature; no los generó una IA.
@@ -51,11 +51,11 @@ Necesitas Harvest Moon 64: Recompiled 1.0.0 o posterior. El mismo archivo `.nrm`
 1. Consigue `hm64_granjera_btn.nrm` en [Releases](https://github.com/RodoLy/HarvestMoon64FarmGirlMod/releases) o [compílalo](#compilar).
 2. En el juego, abre **Mods**, pulsa **Install Mods** y elige el archivo.
 3. Comprueba que **Farm Girl (Back to Nature)** está activado.
-4. Empieza una partida nueva y elige la chica, o carga una de tus partidas. Las guardadas antes de instalar el mod se cargan con la chica.
+4. Empieza una partida nueva y elige la chica. Las partidas empezadas sin el mod siguen como en el juego original, con el chico.
 
 **Opción, en el menú de mods:** *Text*, Female (por defecto, en femenino) u Original. Vale desde el siguiente mensaje.
 
-**Para quitarlo**, desactívalo en el menú de mods. Vuelve a salir el chico y la partida sigue funcionando.
+**Para quitarlo**, desactívalo en el menú de mods. Vuelve a salir el chico y la partida sigue funcionando. Si lo activas otra vez, en esa partida vuelve la chica.
 
 ## Compilar
 

@@ -20,8 +20,8 @@
 //
 // La elección se guarda en la partida, en un hueco que el juego no usa
 // (SramBuffer.padding_118, src/buffers/sramBuffer.h; a cero en las partidas
-// del juego) y que entra en la suma de control. Sin la marca (partidas de
-// antes) sale la chica.
+// del juego) y que entra en la suma de control. Sin la marca (partidas
+// empezadas sin el mod) queda el juego original, con el chico, y no se escribe nada.
 
 #include "modding.h"
 #include "recomputils.h"
@@ -128,6 +128,7 @@ enum {
 
 static u8 eleccion_estado = ELECCION_NADA;
 static u8 eleccion_pendiente = 0;
+static u8 eleccion_del_mod = 0; // la partida se empezó con el mod
 static u8 eleccion_elegido = 1;      // 0 el chico, 1 la chica
 static u8* eleccion_nombre;
 
@@ -310,6 +311,7 @@ static void eleccion_cerrar(void) {
 // será la de elegir.
 RECOMP_HOOK("initializeNewGameState") void eleccion_partida_nueva(void) {
     eleccion_pendiente = 1;
+    eleccion_del_mod = 1;
     diosa_partida_nueva();
 }
 
@@ -432,16 +434,24 @@ const unsigned char* eleccion_texto(u16 banco, u16 mensaje, u16* largo) {
 RECOMP_HOOK("saveGameToSram") void eleccion_guardar(u8 saveSlot) {
     u8* partida = (u8*)SRAM_BUFFER;
 
+    if (!eleccion_del_mod) {
+        return;
+    }
     partida[MARCA_SITIO] = MARCA;
     partida[MARCA_SITIO + 1] = granjera_es_chica ? MARCA_CHICA : MARCA_CHICO;
     diosa_guardar(partida + MARCA_SITIO);
 }
 
 // Después de cargar (también al mirar los diarios o copiarlos): la partida
-// cargada dice quién es la protagonista. Sin marca, la chica.
+// cargada dice quién es la protagonista. Sin marca, el chico, como en el juego.
 RECOMP_HOOK_RETURN("loadGameFromSram") void eleccion_cargar(void) {
     u8* partida = (u8*)SRAM_BUFFER;
 
-    granjera_es_chica = !(partida[MARCA_SITIO] == MARCA && partida[MARCA_SITIO + 1] == MARCA_CHICO);
-    diosa_cargar(partida + MARCA_SITIO);
+    eleccion_del_mod = partida[MARCA_SITIO] == MARCA;
+    granjera_es_chica = eleccion_del_mod && partida[MARCA_SITIO + 1] != MARCA_CHICO;
+    if (eleccion_del_mod) {
+        diosa_cargar(partida + MARCA_SITIO);
+    } else {
+        diosa_partida_nueva();
+    }
 }
