@@ -9,7 +9,7 @@ Versión 1.0.8 · por RodoLy · [Novedades](CHANGELOG.md) (en inglés)
 > [!NOTE]
 > **Sobre la IA.** Para hacer este mod me ayudé de la IA, pero no lo hizo todo ella. La idea y las decisiones son mías, y supervisé todo el trabajo: revisé cómo se ve y se mueve Claire, pedí cambios cuando algo no me convencía y probé el mod en el juego, en mi propia PC. Los dibujos de Claire son de Back to Nature; no los generó una IA.
 >
-> Sé que la IA es un tema delicado para mucha gente, y lo respeto. Por eso lo digo aquí, para que decidas tú. Gracias por pasarte a verlo.
+> Sé que la IA es un tema delicado para mucha gente, y lo respeto. Por eso lo digo aquí, para que decidas tú si usarlo o no. Gracias por pasarte a verlo.
 
 <table>
   <tr>
